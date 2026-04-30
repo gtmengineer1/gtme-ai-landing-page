@@ -10,7 +10,7 @@ This is a developer handoff package for the **GTM Engineering** newsletter landi
 2. **Open Lovable** and start a new project.
 3. **Paste this prompt** (replace the URL):
 
-> Build a marketing site that exactly matches the design at `Wireframe-standalone.html`. It's a newsletter landing page for GTM Engineering. Use the design tokens, typography scale, and component inventory in this README. Use Substack's embed for the email capture. Reproduce the inline diagrams as React components — do not screenshot them.
+> Build a marketing site that exactly matches the design at `[Wireframe-standalone.html](https://github.com/gtmengineer1/gtme-ai-landing-page/Wireframe-standalone.html)`. It's a newsletter landing page for GTM Engineering. Use the design tokens, typography scale, and component inventory in this README. Use Substack's embed for the email capture. Reproduce the inline diagrams as React components — do not screenshot them.
 
 4. **Attach this file** (`README.md`) and/or paste the relevant sections (Tokens, Typography, Components) into the Lovable chat.
 
